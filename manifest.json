@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Word Highlight & Translate",
+  "version": "1.0",
+  "description": "Hover edilen kelimeyi vurgular ve EN→TR çeviri gösterir.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png"
+      
+    }
+  },
+  "icons": {
+    "16": "icon16.png"
+   
+  }
+}
