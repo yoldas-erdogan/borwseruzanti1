@@ -62,6 +62,17 @@
       scheduleHide();
       return;
     }
+        // 👇 Mouse gerçekten kelimenin üstünde mi?
+    if (
+    e.clientX < rect.left ||
+    e.clientX > rect.right ||
+    e.clientY < rect.top ||
+    e.clientY > rect.bottom
+    ) {
+    scheduleHide();
+    return;
+    }
+    
 
     const key = `${rect.left}-${rect.top}-${rect.width}-${rect.height}`;
     if (key === lastKey) return;
